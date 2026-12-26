@@ -1,0 +1,206 @@
+{
+  "seconds_limit": 10.0,
+  "device": "CPU, Python 3.11.9",
+  "seeds": [
+    {
+      "seed": 0,
+      "lectures": 26,
+      "greedy": {
+        "scheduled": 1.0,
+        "seconds": 0.0001351000009890413,
+        "teacher_gaps": 2,
+        "same_day_repeats": 10,
+        "room_changes": 2
+      },
+      "cpsat": {
+        "status": "optimal",
+        "scheduled": 1.0,
+        "seconds": 0.16213599999900907,
+        "hard_violations": 0,
+        "teacher_gaps": 0,
+        "same_day_repeats": 0,
+        "room_changes": 0
+      }
+    },
+    {
+      "seed": 1,
+      "lectures": 27,
+      "greedy": {
+        "scheduled": 1.0,
+        "seconds": 0.00013159999980416615,
+        "teacher_gaps": 2,
+        "same_day_repeats": 9,
+        "room_changes": 6
+      },
+      "cpsat": {
+        "status": "optimal",
+        "scheduled": 1.0,
+        "seconds": 0.17674260000057984,
+        "hard_violations": 0,
+        "teacher_gaps": 0,
+        "same_day_repeats": 0,
+        "room_changes": 0
+      }
+    },
+    {
+      "seed": 2,
+      "lectures": 31,
+      "greedy": {
+        "scheduled": 1.0,
+        "seconds": 0.00014910000027157366,
+        "teacher_gaps": 3,
+        "same_day_repeats": 12,
+        "room_changes": 6
+      },
+      "cpsat": {
+        "status": "optimal",
+        "scheduled": 1.0,
+        "seconds": 0.18904569999904197,
+        "hard_violations": 0,
+        "teacher_gaps": 0,
+        "same_day_repeats": 0,
+        "room_changes": 0
+      }
+    },
+    {
+      "seed": 3,
+      "lectures": 29,
+      "greedy": {
+        "scheduled": 1.0,
+        "seconds": 0.00013980000039737206,
+        "teacher_gaps": 5,
+        "same_day_repeats": 10,
+        "room_changes": 5
+      },
+      "cpsat": {
+        "status": "optimal",
+        "scheduled": 1.0,
+        "seconds": 0.18090339999980642,
+        "hard_violations": 0,
+        "teacher_gaps": 0,
+        "same_day_repeats": 0,
+        "room_changes": 0
+      }
+    },
+    {
+      "seed": 4,
+      "lectures": 25,
+      "greedy": {
+        "scheduled": 1.0,
+        "seconds": 0.00011910000102943741,
+        "teacher_gaps": 4,
+        "same_day_repeats": 5,
+        "room_changes": 6
+      },
+      "cpsat": {
+        "status": "optimal",
+        "scheduled": 1.0,
+        "seconds": 0.14952810000067984,
+        "hard_violations": 0,
+        "teacher_gaps": 0,
+        "same_day_repeats": 0,
+        "room_changes": 0
+      }
+    },
+    {
+      "seed": 5,
+      "lectures": 30,
+      "greedy": {
+        "scheduled": 1.0,
+        "seconds": 0.00016390000018873252,
+        "teacher_gaps": 3,
+        "same_day_repeats": 10,
+        "room_changes": 2
+      },
+      "cpsat": {
+        "status": "optimal",
+        "scheduled": 1.0,
+        "seconds": 0.20843070000046282,
+        "hard_violations": 0,
+        "teacher_gaps": 0,
+        "same_day_repeats": 0,
+        "room_changes": 0
+      }
+    },
+    {
+      "seed": 6,
+      "lectures": 27,
+      "greedy": {
+        "scheduled": 1.0,
+        "seconds": 0.00014179999925545417,
+        "teacher_gaps": 5,
+        "same_day_repeats": 7,
+        "room_changes": 2
+      },
+      "cpsat": {
+        "status": "optimal",
+        "scheduled": 1.0,
+        "seconds": 0.16325139999935345,
+        "hard_violations": 0,
+        "teacher_gaps": 0,
+        "same_day_repeats": 0,
+        "room_changes": 0
+      }
+    },
+    {
+      "seed": 7,
+      "lectures": 27,
+      "greedy": {
+        "scheduled": 1.0,
+        "seconds": 0.00013380000018514693,
+        "teacher_gaps": 5,
+        "same_day_repeats": 10,
+        "room_changes": 3
+      },
+      "cpsat": {
+        "status": "optimal",
+        "scheduled": 1.0,
+        "seconds": 0.17636789999960456,
+        "hard_violations": 0,
+        "teacher_gaps": 0,
+        "same_day_repeats": 0,
+        "room_changes": 0
+      }
+    },
+    {
+      "seed": 8,
+      "lectures": 26,
+      "greedy": {
+        "scheduled": 1.0,
+        "seconds": 0.0001247000000148546,
+        "teacher_gaps": 7,
+        "same_day_repeats": 8,
+        "room_changes": 7
+      },
+      "cpsat": {
+        "status": "optimal",
+        "scheduled": 1.0,
+        "seconds": 0.18589470000006258,
+        "hard_violations": 0,
+        "teacher_gaps": 0,
+        "same_day_repeats": 0,
+        "room_changes": 0
+      }
+    },
+    {
+      "seed": 9,
+      "lectures": 28,
+      "greedy": {
+        "scheduled": 1.0,
+        "seconds": 0.00014600000031350646,
+        "teacher_gaps": 4,
+        "same_day_repeats": 8,
+        "room_changes": 3
+      },
+      "cpsat": {
+        "status": "optimal",
+        "scheduled": 1.0,
+        "seconds": 0.16429619999871647,
+        "hard_violations": 0,
+        "teacher_gaps": 0,
+        "same_day_repeats": 0,
+        "room_changes": 0
+      }
+    }
+  ]
+}
