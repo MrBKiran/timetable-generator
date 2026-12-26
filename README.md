@@ -40,3 +40,13 @@ Full run record: `reports/metrics.json`.
 ## Limitations
 
 Room capacity is hard. Soft weights (gaps 3, same-day repeats 2, room changes 1) are choices, not measured preferences. Explanations name simple causes; a deeper clash is reported only as proven infeasible.
+
+## Web page
+
+`docs/` is a static page. It uses its own search solver in the browser, not CP-SAT: it keeps every hard rule but does not prove the result is the best possible.
+
+```
+python -m http.server -d docs
+```
+
+Then open http://localhost:8000. To refresh the page's data, install `requirements-dev.txt` and run `python -m tt.export` with `PYTHONPATH=src`. `tests/test_site.py` checks the page against the Python code and needs Node.

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A week that fits</title>
+<meta name="description" content="A timetable built from courses, rooms and blocked periods. Move a lecture and the rest rearranges around it.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>:root{--accent-light:#1757ac;--accent-dark:#6aabf1}.week{table-layout:fixed;min-width:560px}.week td,.week th{padding:4px}.week thead th:first-child{width:56px}.lecture{display:block;width:100%;text-align:left;margin:0 0 4px;padding:5px 8px;border-left-width:5px;line-height:1.3;font-weight:400;font-size:.8rem}.lecture span{display:block;color:var(--muted)}.lecture[aria-pressed=true] span{color:inherit}.drop{width:100%;border-style:dashed;font-size:.75rem;padding:2px}</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>A week that fits</h1>
+<p>A timetable built from courses, rooms and blocked periods. Move a lecture and the rest rearranges around it.</p>
+<p class="small"><a href="#evidence">How well it works</a> &nbsp; <a href="https://github.com/MrBKiran/timetable-generator">Source code</a></p>
+</div></header>
+<main>
+<div class="wrap layout">
+<div class="controls"></div>
+<section class="stage" aria-live="polite"><div id="result"></div></section>
+</div>
+<div class="wrap evidence" id="evidence"></div>
+</main>
+<footer class="wrap small muted" style="padding-bottom:32px">The sample courses are generated. Nothing you upload leaves your browser.</footer>
+<div id="tip" role="tooltip"></div>
+<noscript><p class="wrap">This page needs JavaScript.</p></noscript>
+<script src="common.js"></script>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
