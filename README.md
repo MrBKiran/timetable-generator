@@ -2,7 +2,37 @@
 
 **Live page:** https://mrbkiran.github.io/timetable-generator/
 
-Build a weekly timetable from courses, rooms and blocked slots, explain impossible requests, lock lectures and export a sheet per teacher.
+## What it does
+
+This project builds a weekly class timetable from a list of courses, rooms and times when teachers are unavailable. No teacher, student group or room is ever double-booked, and every room is big enough. Among valid timetables it prefers fewer gaps in a teacher's day, no repeat of a course on the same day, and no room changes.
+
+You can lock a lecture to a time and solve again. If the rules cannot all be met, it says why where it can.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    csvs[("courses, rooms,<br/>blocked CSVs")] --> validate["validate.py<br/>check and explain conflicts"]
+    validate --> solver["solver.py<br/>CP-SAT"]
+    validate --> greedy["baseline.py<br/>greedy"]
+    solver --> score["score.py<br/>independent check"]
+    greedy --> score
+    score --> app["Streamlit app<br/>and Excel export"]
+    csvs --> export["export.py"]
+    export --> json[("docs/data.json")]
+    json --> page["Web page<br/>model.js has its own solver"]
+```
+
+| File | What it does |
+|---|---|
+| `src/tt/validate.py` | Reads the inputs, expands courses into lectures and finds clear impossibilities |
+| `src/tt/solver.py` | The CP-SAT model: hard rules as constraints, preferences as weighted penalties |
+| `src/tt/baseline.py` | A greedy scheduler to compare against |
+| `src/tt/score.py` | Checks a timetable without sharing code with the solver |
+| `src/tt/generate.py` | Makes sample instances that are known to be solvable |
+| `src/tt/run.py` | Command line solving and the benchmark |
+| `app/streamlit_app.py` | Upload, lock lectures, download a sheet per teacher |
+| `docs/` | The web page: a depth-first search, then swaps to improve the result |
 
 ## Setup (Windows PowerShell, Python 3.11)
 
@@ -20,10 +50,6 @@ Tests run offline on generated examples and need no account.
 ## Data
 
 No download needed. `data/sample/` holds a generated instance (`python -m tt.generate --seed 0`). The rules follow the idea of the [ITC 2007 curriculum track](https://www.eeecs.qub.ac.uk/itc2007/curriculmcourse/course_curriculm_index.htm) but are not identical, so scores are not comparable with published ones.
-
-## How it works
-
-`CSV or table -> src/tt/ (validate, features, model, evaluate) -> app/streamlit_app.py`
 
 ## Results
 
