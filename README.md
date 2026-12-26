@@ -1,5 +1,7 @@
 # Intelligent Timetable Generator
 
+**Live page:** https://mrbkiran.github.io/timetable-generator/
+
 Build a weekly timetable from courses, rooms and blocked slots, explain impossible requests, lock lectures and export a sheet per teacher.
 
 ## Setup (Windows PowerShell, Python 3.11)
